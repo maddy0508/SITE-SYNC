@@ -1,5 +1,11 @@
 # SITE-SYNC
 
+> **Governance precedence — 25 December 2026 (draft notice):** The product roadmap and milestone labels below are historical product-direction material. For current milestone sequencing and operative scope, use the [locked Master Blueprint](MASTER_BLUEPRINT/MASTER_BLUEPRINT.md), formally approved execution packages and the reconciled [MMM-158](https://linear.app/mmmck/issue/MMM-158/m3-map-gis-operating-surface-v141-recovered-pending-ep-70-approval) record. The issue records evidence and dependencies; it does not itself approve an execution package.
+>
+> M2 Projects & Sites was accepted under EP-6.0 on 29 October 2026 ([booked acceptance](https://github.com/maddy0508/SITE-SYNC/commit/a0e9b7fa2ace8dc0bbca5879ed63f1e1d72fc014)). That reference-domain gate is distinct from Android product qualification. M3 Map/GIS remains non-operative: later v1.41 contract recovered, ratification and governing interpretation unresolved, AC-15 amendment/signing evidence outstanding. Do not implement M3 before human approval, verified EP-7.0 freeze/sign/tag and E-01–14 READY. Do not treat the older M2 TODAY / M3 PEOPLE roadmap as operative milestone authority.
+>
+> Preserve the historical text below. This documentation notice does not approve M3, change production, reopen M2, or modify any locked package.
+
 SITE-SYNC is a native Android, offline-first field-operations platform for construction and solar projects.
 
 It is not an attendance app with extras. The product connects people, work, safety, documents, map/GPS, spatial progress, reporting, analytics, communications and administration into one secure operational record.
